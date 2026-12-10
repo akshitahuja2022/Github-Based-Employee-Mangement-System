@@ -89,8 +89,6 @@ Github-Based-Employee-Mangement-System/
    ```
    (Or `npm run dev` if you use nodemon.)
 
-5. **Open the app**
-   - API: http://localhost:5000/api/employees
 
 ## API Endpoints
 
@@ -185,7 +183,7 @@ The `.gitignore` excludes files that should not be tracked: `node_modules/`, `.e
 
 ## Screenshots
 
-> Replace the image paths below with your own screenshots (e.g. in a `screenshots/` folder).
+> I have attached a Git Screenshot Images folder in this repo
 
 | Evidence | Screenshot |
 |---|---|
