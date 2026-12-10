@@ -1,5 +1,4 @@
 import mongoose from "mongoose";
-import { useDeferredValue } from "react";
 
 const employeeSchema = new mongoose.Schema(
   {
