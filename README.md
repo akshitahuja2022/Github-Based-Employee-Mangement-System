@@ -19,7 +19,6 @@ A simple Employee Management System (CRUD) built with **Node.js, Express and Mon
 
 - **Employee registration**: add a new employee with validation and duplicate-email protection
 - **Employee listing**: view all employees, with search (name or email) and department filter
-- **Single employee lookup**: fetch one employee by ID
 - **Update employee**: edit employee details with schema validation
 - **Delete employee**: remove an employee record
 - Proper HTTP status codes and error messages (`400`, `404`, `409`, `500`)
@@ -40,11 +39,14 @@ Github-Based-Employee-Mangement-System/
 ├── config/
 │   └── db.js                  # MongoDB connection
 ├── controllers/
-│   └── employeeController.js  # CRUD logic
+│   └── employeeController.js  # employee registraion
+│   └── employeeDelete.controller.js  # delete employee id
+│   └── employeeListing.controller.js # fetched all employees 
+│   └── employeeUpdate.controller.js  # update employee id
 ├── models/
 │   └── Employee.js            # Mongoose schema
 ├── routes/
-│   └── employeeRoutes.js      # API routes
+│   └── employee.route.js      # API routes
 ├── .env               # Sample environment variables
 ├── .gitignore
 ├── package.json
@@ -75,7 +77,7 @@ Github-Based-Employee-Mangement-System/
 
 3. **Create the environment file**
    ```bash
-   cp .env.example .env
+   cp .env
    ```
    Then edit `.env`:
    ```env
@@ -96,10 +98,10 @@ Base URL: `/api/employees`
 
 | Method | Endpoint | Description | Success | Errors |
 |---|---|---|---|---|
-| POST | `/api//create` | Register a new employee | `201` | `400` validation, `409` duplicate email |
+| POST | `/api/create` | Register a new employee | `201` | `400` validation |
 | GET | `/api/allEmployees` | Fetched All Employees | `200` | `500` |
-| PUT | `/api/employees/:id` | Update an employee | `200` | `400`, `404`, `409` |
-| DELETE | `/api/employees/:id` | Delete an employee | `200` | `400`, `404` |
+| PUT | `/api/employees/:id` | Update an employee | `200` | `400`, `404`, `409`, `500` |
+| DELETE | `/api/employees/:id` | Delete an employee | `200` | `400`, `404`, `500` |
 
 ### Employee schema
 
@@ -121,12 +123,12 @@ curl -X POST http://localhost:5000/api/employees \
 
 ## Testing the API
 
-Each feature was tested manually with `curl` / Postman before merging:
+Each feature was tested manually with Postman before merging:
 
 | Test | Expected result |
 |---|---|
 | POST a valid employee | `201` with the saved document |
-| GET all employees | `200` with `count` and `employees` |
+| GET all employees | `200` with all records |
 | PUT with a valid ID | `200` with updated document |
 | DELETE a valid ID | `200` "Employee deleted successfully" |
 
