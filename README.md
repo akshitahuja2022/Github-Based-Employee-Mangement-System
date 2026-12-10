@@ -12,7 +12,6 @@ A simple Employee Management System (CRUD) built with **Node.js, Express and Mon
 - [Testing the API](#testing-the-api)
 - [Git and GitHub Workflow](#git-and-github-workflow)
 - [Screenshots](#screenshots)
-- [Limitations](#limitations)
 - [Responsible AI Use](#responsible-ai-use)
 - [Author](#author)
 
@@ -190,14 +189,11 @@ The `.gitignore` excludes files that should not be tracked: `node_modules/`, `.e
 
 | Evidence | Screenshot |
 |---|---|
-| `git init` and `git status` | `screenshots/git-init-status.png` |
-| Branches (`git branch -a`) | `screenshots/git-branches.png` |
-| Commit history (`git log --oneline --graph --all`) | `screenshots/git-log-graph.png` |
-| Remote (`git remote -v`) | `screenshots/git-remote.png` |
-| GitHub repository home | `screenshots/github-repo.png` |
-| GitHub branches page | `screenshots/github-branches.png` |
-| Merged Pull Requests | `screenshots/github-pull-requests.png` |
-| Application UI | `screenshots/app-ui.png` |
+| Commit history | `Git History.png` |
+| GitHub repository home | `Github Repo.png` |
+| GitHub branches page | `Git Branches.png` |
+| Github Commits | `Github Commits.png` |
+| Github Commands | `Git commands.png` |
 
 ## Responsible AI Use
 
