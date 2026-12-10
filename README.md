@@ -98,8 +98,8 @@ Base URL: `/api/employees`
 
 | Method | Endpoint | Description | Success | Errors |
 |---|---|---|---|---|
-| POST | `/api/employees` | Register a new employee | `201` | `400` validation, `409` duplicate email |
-| GET | `/api/employees` | Fetched All Employees | `200` | `500` |
+| POST | `/api//create` | Register a new employee | `201` | `400` validation, `409` duplicate email |
+| GET | `/api/allEmployees` | Fetched All Employees | `200` | `500` |
 | PUT | `/api/employees/:id` | Update an employee | `200` | `400`, `404`, `409` |
 | DELETE | `/api/employees/:id` | Delete an employee | `200` | `400`, `404` |
 
