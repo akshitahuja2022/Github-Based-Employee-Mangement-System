@@ -3,6 +3,6 @@ import { createEmployee } from "../controllers/EmployeeController.js";
 
 const employeeRouter = express.Router();
 
-employeeRouter.post("/create", createEmployee);
+employeeRouter.post("/employees", createEmployee);
 
 export default employeeRouter;
