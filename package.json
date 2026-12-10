@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.4"
+  },
+  "name": "github-based-employee-mangement",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akshitahuja2022/Github-Based-Employee-Mangement-System.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/akshitahuja2022/Github-Based-Employee-Mangement-System/issues"
+  },
+  "homepage": "https://github.com/akshitahuja2022/Github-Based-Employee-Mangement-System#readme"
+}
