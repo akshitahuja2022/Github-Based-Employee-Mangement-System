@@ -189,11 +189,11 @@ The `.gitignore` excludes files that should not be tracked: `node_modules/`, `.e
 
 | Evidence | Screenshot |
 |---|---|
-| Commit history | `Git History.png` |
-| GitHub repository home | `Github Repo.png` |
-| GitHub branches page | `Git Branches.png` |
-| Github Commits | `Github Commits.png` |
-| Github Commands | `Git commands.png` |
+| Commit history | `Git Screenshots Images/Git History.png` |
+| GitHub repository home | `Git Screenshots Images/Github Repo.png` |
+| GitHub branches page | `Git Screenshots Images/Git Branches.png` |
+| Github Commits | `Git Screenshots Images/Github Commits.png` |
+| Github Commands | `Git Screenshots Images/Git commands.png` |
 
 ## Responsible AI Use
 
