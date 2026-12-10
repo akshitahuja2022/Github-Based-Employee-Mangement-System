@@ -19,7 +19,6 @@ A simple Employee Management System (CRUD) built with **Node.js, Express and Mon
 
 - **Employee registration**: add a new employee with validation and duplicate-email protection
 - **Employee listing**: view all employees, with search (name or email) and department filter
-- **Single employee lookup**: fetch one employee by ID
 - **Update employee**: edit employee details with schema validation
 - **Delete employee**: remove an employee record
 - Proper HTTP status codes and error messages (`400`, `404`, `409`, `500`)
@@ -40,11 +39,14 @@ Github-Based-Employee-Mangement-System/
 ├── config/
 │   └── db.js                  # MongoDB connection
 ├── controllers/
-│   └── employeeController.js  # CRUD logic
+│   └── employeeController.js  # employee registraion
+│   └── employeeDelete.controller.js  # delete employee id
+│   └── employeeListing.controller.js # fetched all employees 
+│   └── employeeUpdate.controller.js  # update employee id
 ├── models/
 │   └── Employee.js            # Mongoose schema
 ├── routes/
-│   └── employeeRoutes.js      # API routes
+│   └── employee.route.js      # API routes
 ├── .env               # Sample environment variables
 ├── .gitignore
 ├── package.json
@@ -75,7 +77,7 @@ Github-Based-Employee-Mangement-System/
 
 3. **Create the environment file**
    ```bash
-   cp .env.example .env
+   cp .env
    ```
    Then edit `.env`:
    ```env
@@ -89,8 +91,6 @@ Github-Based-Employee-Mangement-System/
    ```
    (Or `npm run dev` if you use nodemon.)
 
-5. **Open the app**
-   - API: http://localhost:5000/api/employees
 
 ## API Endpoints
 
@@ -98,10 +98,10 @@ Base URL: `/api/employees`
 
 | Method | Endpoint | Description | Success | Errors |
 |---|---|---|---|---|
-| POST | `/api//create` | Register a new employee | `201` | `400` validation, `409` duplicate email |
+| POST | `/api/create` | Register a new employee | `201` | `400` validation |
 | GET | `/api/allEmployees` | Fetched All Employees | `200` | `500` |
-| PUT | `/api/employees/:id` | Update an employee | `200` | `400`, `404`, `409` |
-| DELETE | `/api/employees/:id` | Delete an employee | `200` | `400`, `404` |
+| PUT | `/api/employees/:id` | Update an employee | `200` | `400`, `404`, `409`, `500` |
+| DELETE | `/api/employees/:id` | Delete an employee | `200` | `400`, `404`, `500` |
 
 ### Employee schema
 
@@ -123,12 +123,12 @@ curl -X POST http://localhost:5000/api/employees \
 
 ## Testing the API
 
-Each feature was tested manually with `curl` / Postman before merging:
+Each feature was tested manually with Postman before merging:
 
 | Test | Expected result |
 |---|---|
 | POST a valid employee | `201` with the saved document |
-| GET all employees | `200` with `count` and `employees` |
+| GET all employees | `200` with all records |
 | PUT with a valid ID | `200` with updated document |
 | DELETE a valid ID | `200` "Employee deleted successfully" |
 
@@ -185,24 +185,28 @@ The `.gitignore` excludes files that should not be tracked: `node_modules/`, `.e
 
 ## Screenshots
 
-> Replace the image paths below with your own screenshots (e.g. in a `screenshots/` folder).
+> I have attached a Git Screenshot Images folder in this repo
 
 | Evidence | Screenshot |
 |---|---|
-| Commit history | `Git History.png` |
-| GitHub repository home | `Github Repo.png` |
-| GitHub branches page | `Git Branches.png` |
-| Github Commits | `Github Commits.png` |
-| Github Commands | `Git commands.png` |
+| Commit history | `Git Screenshots Images/Git History.png` |
+| GitHub repository home | `Git Screenshots Images/Github Repo.png` |
+| GitHub branches page | `Git Screenshots Images/Git Branches.png` |
+| Github Commits | `Git Screenshots Images/Github Commits.png` |
+| Github Commands | `Git Screenshots Images/Git commands.png` |
 
 ## Responsible AI Use
 
 An AI assistant (Claude) was used as a guide for planning the Git workflow and for drafting code and documentation. All code was written into the repository by the author, run locally, and verified against the test table above before being committed and merged. AI suggestions were reviewed and adjusted rather than copied blindly.
 
+## Project Summary
+
+This project is a Node.js, Express and MongoDB Employee Management System with employee registration, listing, update and delete features. Git was used for version control from the start: a local repository was created with `git init`, a `.gitignore` excluded `node_modules/`, `.env` and logs, and the project was pushed to GitHub as the central remote. Each feature was built on its own branch (`feature/project-setup`, `feature/employee-registration`, `feature/employee-listing`, `feature/update-employee`, `feature/delete-employee`, `docs/readme-update`) with small commits using `feat:`, `docs:` and `chore:` messages. After manual testing, every branch was pushed and merged into `main` through a Pull Request, keeping `main` stable and the history clean. The history was verified with `git log --oneline --graph --all` and the GitHub commits, branches and Pull Requests pages. Git tracked every change locally, and GitHub provided remote storage, branch visibility and the Pull Request workflow.
+
 ## Author
 
 **Akshit Ahuja**
-GitHub: [@akshitahuja2022](https://github.com/akshitahuja2022)
+GitHub: [@akshitahuja2022](https://github.com/akshitahuja2022) || UI Developer | Spartan Infosoft Pvt. Ltd
 
 ---
 
