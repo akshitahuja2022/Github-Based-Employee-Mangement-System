@@ -197,10 +197,14 @@ The `.gitignore` excludes files that should not be tracked: `node_modules/`, `.e
 
 An AI assistant (Claude) was used as a guide for planning the Git workflow and for drafting code and documentation. All code was written into the repository by the author, run locally, and verified against the test table above before being committed and merged. AI suggestions were reviewed and adjusted rather than copied blindly.
 
+## Project Summary
+
+This project is a Node.js, Express and MongoDB Employee Management System with employee registration, listing, update and delete features. Git was used for version control from the start: a local repository was created with `git init`, a `.gitignore` excluded `node_modules/`, `.env` and logs, and the project was pushed to GitHub as the central remote. Each feature was built on its own branch (`feature/project-setup`, `feature/employee-registration`, `feature/employee-listing`, `feature/update-employee`, `feature/delete-employee`, `docs/readme-update`) with small commits using `feat:`, `docs:` and `chore:` messages. After manual testing, every branch was pushed and merged into `main` through a Pull Request, keeping `main` stable and the history clean. The history was verified with `git log --oneline --graph --all` and the GitHub commits, branches and Pull Requests pages. Git tracked every change locally, and GitHub provided remote storage, branch visibility and the Pull Request workflow.
+
 ## Author
 
 **Akshit Ahuja**
-GitHub: [@akshitahuja2022](https://github.com/akshitahuja2022)
+GitHub: [@akshitahuja2022](https://github.com/akshitahuja2022) || UI Developer | Spartan Infosoft Pvt. Ltd
 
 ---
 
