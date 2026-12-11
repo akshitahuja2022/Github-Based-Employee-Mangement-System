@@ -94,8 +94,6 @@ Github-Based-Employee-Mangement-System/
 
 ## API Endpoints
 
-Base URL: `/api/employees`
-
 | Method | Endpoint | Description | Success | Errors |
 |---|---|---|---|---|
 | POST | `/api/create` | Register a new employee | `201` | `400` validation |
@@ -206,7 +204,7 @@ This project is a Node.js, Express and MongoDB Employee Management System with e
 ## Author
 
 **Akshit Ahuja**
-GitHub: [@akshitahuja2022](https://github.com/akshitahuja2022) || UI Developer | Spartan Infosoft Pvt. Ltd
+GitHub: [@akshitahuja2022](https://github.com/akshitahuja2022) || UI Developer || Spartan Infosoft Pvt. Ltd
 
 ---
 
